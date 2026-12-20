@@ -17,7 +17,7 @@ let dismissed = false;
 export function renderMoreGames({host,game,lang,completed}) {
  host.replaceChildren(); host.hidden = !completed || dismissed;
  if (host.hidden) return;
- const words=copy[lang]||copy.en, party=game==='mindli';
+ const words=copy[lang]||copy.en, party=game!=='bubble';
  const heading=document.createElement('h3'); heading.textContent=words[0];
  const text=document.createElement('p'); text.textContent=words[party?1:2];
  const link=document.createElement('a'); link.className='primary'; link.textContent=words[3];
